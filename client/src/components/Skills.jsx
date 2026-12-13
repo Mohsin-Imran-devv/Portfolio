@@ -2,12 +2,13 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { 
-  SiHtml5, SiCss3, SiJavascript, SiReact, SiTailwindcss,
+  SiHtml5, SiCss3, SiJavascript, SiTypescript, SiReact, SiNextdotjs, SiTailwindcss,
+  SiDart, SiFlutter,
   SiNodedotjs, SiExpress, SiMongodb, SiMysql,
   SiGit, SiGithub, SiVercel
 } from 'react-icons/si';
 import { 
-  FaCode, FaServer, FaDatabase, FaTools, FaJava 
+  FaCode, FaServer, FaDatabase, FaTools, FaJava, FaMobileAlt 
 } from 'react-icons/fa';
 import { TbBrandCpp } from 'react-icons/tb';
 
@@ -23,6 +24,7 @@ const Skills = () => {
     { id: 'frontend', label: 'Frontend', icon: FaCode },
     { id: 'backend', label: 'Backend', icon: FaServer },
     { id: 'database', label: 'Databases', icon: FaDatabase },
+    { id: 'mobile', label: 'Mobile', icon: FaMobileAlt },
     { id: 'tools', label: 'Tools & Others', icon: FaTools },
   ];
 
@@ -31,7 +33,9 @@ const Skills = () => {
       { name: 'HTML5', icon: SiHtml5, level: 95, color: 'text-orange-500', bgColor: 'bg-orange-50 dark:bg-orange-900/20' },
       { name: 'CSS3', icon: SiCss3, level: 90, color: 'text-blue-500', bgColor: 'bg-blue-50 dark:bg-blue-900/20' },
       { name: 'JavaScript', icon: SiJavascript, level: 88, color: 'text-yellow-500', bgColor: 'bg-yellow-50 dark:bg-yellow-900/20' },
+      { name: 'TypeScript', icon: SiTypescript, level: 75, color: 'text-blue-600', bgColor: 'bg-blue-50 dark:bg-blue-900/20' },
       { name: 'React.js', icon: SiReact, level: 85, color: 'text-cyan-500', bgColor: 'bg-cyan-50 dark:bg-cyan-900/20' },
+      { name: 'Next.js', icon: SiNextdotjs, level: 70, color: 'text-gray-900 dark:text-white', bgColor: 'bg-gray-50 dark:bg-gray-800/20' },
       { name: 'Tailwind CSS', icon: SiTailwindcss, level: 90, color: 'text-teal-500', bgColor: 'bg-teal-50 dark:bg-teal-900/20' },
     ],
     backend: [
@@ -41,6 +45,10 @@ const Skills = () => {
     database: [
       { name: 'MongoDB', icon: SiMongodb, level: 78, color: 'text-green-600', bgColor: 'bg-green-50 dark:bg-green-900/20' },
       { name: 'MySQL', icon: SiMysql, level: 75, color: 'text-blue-600', bgColor: 'bg-blue-50 dark:bg-blue-900/20' },
+    ],
+    mobile: [
+      { name: 'Flutter', icon: SiFlutter, level: 70, color: 'text-sky-500', bgColor: 'bg-sky-50 dark:bg-sky-900/20' },
+      { name: 'Dart', icon: SiDart, level: 72, color: 'text-cyan-600', bgColor: 'bg-cyan-50 dark:bg-cyan-900/20' },
     ],
     tools: [
       { name: 'C++', icon: TbBrandCpp, level: 80, color: 'text-blue-700', bgColor: 'bg-blue-50 dark:bg-blue-900/20' },
@@ -60,6 +68,7 @@ const Skills = () => {
     if (activeCategory === 'all' || activeCategory === 'frontend') allSkills.push(...skills.frontend);
     if (activeCategory === 'all' || activeCategory === 'backend') allSkills.push(...skills.backend);
     if (activeCategory === 'all' || activeCategory === 'database') allSkills.push(...skills.database);
+    if (activeCategory === 'all' || activeCategory === 'mobile') allSkills.push(...skills.mobile);
     if (activeCategory === 'all' || activeCategory === 'tools') {
       allSkills.push(...skills.tools);
       allSkills.push(...skills.concepts);

@@ -16,6 +16,8 @@ import {
   SiAmazon,
   SiGoogle,
   SiYoutube,
+  SiNextdotjs,
+  SiTypescript,
 } from "react-icons/si";
 import {
   FaShoppingCart,
@@ -33,6 +35,7 @@ import {
   FaGamepad,
   FaQuoteRight,
   FaCalculator,
+  FaUserShield,
 } from "react-icons/fa";
 import { BsGrid3X3GapFill } from "react-icons/bs";
 import { MdCardGiftcard } from "react-icons/md";
@@ -47,9 +50,32 @@ const Projects = () => {
     threshold: 0.1,
   });
 
-  const filters = ["All", "Full Stack", "React", "JavaScript"];
+  const filters = ["All", "Full Stack", "Next.js", "React", "JavaScript"];
 
   const projects = [
+    // ==================== NEXT.JS PROJECTS ====================
+    {
+      id: 23,
+      title: "Authentication System",
+      icon: FaUserShield,
+      description:
+        "Next.js authentication app with login, sign up & forgot password flows.",
+      longDescription:
+        "A modern authentication app built with Next.js. Includes a clean login screen, sign up flow and forgot password option, with a responsive UI, deployed on Vercel.",
+      category: "Next.js",
+      tech: ["Next.js", "React.js", "Authentication", "Vercel"],
+      techIcons: [SiNextdotjs, SiReact],
+      github: "https://github.com/Mohsin-Imran-devv/Authentication.git",
+      live: "https://authentication-pied-sigma.vercel.app",
+      features: [
+        "Email & Password Login",
+        "Sign Up Flow",
+        "Forgot Password",
+        "Responsive Design",
+        "Deployed on Vercel",
+      ],
+    },
+
     // ==================== FULL STACK PROJECTS ====================
     {
       id: 1,
@@ -579,9 +605,11 @@ const Projects = () => {
                           className={`px-3 py-1 rounded-full text-xs font-semibold backdrop-blur-sm ${
                             project.category === "Full Stack"
                               ? "bg-purple-100/90 text-purple-700 dark:bg-purple-900/50 dark:text-purple-300"
-                              : project.category === "React"
-                                ? "bg-cyan-100/90 text-cyan-700 dark:bg-cyan-900/50 dark:text-cyan-300"
-                                : "bg-yellow-100/90 text-yellow-700 dark:bg-yellow-900/50 dark:text-yellow-300"
+                              : project.category === "Next.js"
+                                ? "bg-gray-900/90 text-white dark:bg-white/20 dark:text-white"
+                                : project.category === "React"
+                                  ? "bg-cyan-100/90 text-cyan-700 dark:bg-cyan-900/50 dark:text-cyan-300"
+                                  : "bg-yellow-100/90 text-yellow-700 dark:bg-yellow-900/50 dark:text-yellow-300"
                           }`}
                         >
                           {project.category}
