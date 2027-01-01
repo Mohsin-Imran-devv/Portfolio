@@ -1,5 +1,5 @@
-import React from 'react';
-import { motion } from 'framer-motion';
+import React from "react";
+import { motion } from "framer-motion";
 
 const LoadingScreen = () => {
   return (
@@ -11,13 +11,13 @@ const LoadingScreen = () => {
     >
       <div className="text-center">
         <motion.div
-          animate={{ 
+          animate={{
             rotate: 360,
             scale: [1, 1.2, 1],
           }}
-          transition={{ 
+          transition={{
             rotate: { duration: 2, repeat: Infinity, ease: "linear" },
-            scale: { duration: 1, repeat: Infinity, ease: "easeInOut" }
+            scale: { duration: 1, repeat: Infinity, ease: "easeInOut" },
           }}
           className="w-20 h-20 mx-auto mb-8 rounded-full border-4 border-primary-500 border-t-transparent"
         />

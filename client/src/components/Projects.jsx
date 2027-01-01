@@ -53,7 +53,6 @@ const Projects = () => {
   const filters = ["All", "Full Stack", "Next.js", "React", "JavaScript"];
 
   const projects = [
-    // ==================== NEXT.JS PROJECTS ====================
     {
       id: 23,
       title: "Authentication System",
@@ -75,8 +74,6 @@ const Projects = () => {
         "Deployed on Vercel",
       ],
     },
-
-    // ==================== FULL STACK PROJECTS ====================
     {
       id: 1,
       title: "E-Commerce Full Stack",
@@ -149,8 +146,6 @@ const Projects = () => {
         "Responsive Design",
       ],
     },
-
-    // ==================== REACT PROJECTS ====================
     {
       id: 5,
       title: "Country Info App",
@@ -340,8 +335,6 @@ const Projects = () => {
         "Interactive UI",
       ],
     },
-
-    // ==================== FRONTEND CLONES ====================
     {
       id: 15,
       title: "Quote Generator",
@@ -405,8 +398,6 @@ const Projects = () => {
         "Smooth Animations",
       ],
     },
-
-    // ==================== JAVASCRIPT GAMES ====================
     {
       id: 19,
       title: "Tic Tac Toe Game",

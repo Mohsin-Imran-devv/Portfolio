@@ -1,10 +1,10 @@
-import React, { useEffect, useState, useCallback } from 'react';
-import { motion } from 'framer-motion';
-import { TypeAnimation } from 'react-type-animation';
-import { FiArrowDown, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi';
-import { Link } from 'react-scroll';
-import Particles from '@tsparticles/react';
-import { loadSlim } from '@tsparticles/slim';
+import React, { useEffect, useState, useCallback } from "react";
+import { motion } from "framer-motion";
+import { TypeAnimation } from "react-type-animation";
+import { FiArrowDown, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
+import { Link } from "react-scroll";
+import Particles from "@tsparticles/react";
+import { loadSlim } from "@tsparticles/slim";
 
 const Hero = () => {
   const particlesInit = useCallback(async (engine) => {
@@ -14,34 +14,34 @@ const Hero = () => {
   const particlesOptions = {
     fpsLimit: 60,
     particles: {
-      number: { 
-        value: 50, 
-        density: { 
-          enable: true, 
-          area: 800 
-        } 
+      number: {
+        value: 50,
+        density: {
+          enable: true,
+          area: 800,
+        },
       },
       color: { value: "#3b82f6" },
       shape: { type: "circle" },
-      opacity: { 
-        value: 0.3, 
+      opacity: {
+        value: 0.3,
         random: true,
         animation: {
           enable: true,
           speed: 1,
-          minimumValue: 0.1
-        }
+          minimumValue: 0.1,
+        },
       },
-      size: { 
-        value: 3, 
-        random: true 
+      size: {
+        value: 3,
+        random: true,
       },
       links: {
         enable: true,
         distance: 150,
         color: "#3b82f6",
         opacity: 0.15,
-        width: 1
+        width: 1,
       },
       move: {
         enable: true,
@@ -49,37 +49,37 @@ const Hero = () => {
         direction: "none",
         random: true,
         straight: false,
-        outModes: { default: "bounce" }
-      }
+        outModes: { default: "bounce" },
+      },
     },
     interactivity: {
       detect_on: "canvas",
       events: {
-        onHover: { 
-          enable: true, 
-          mode: "grab" 
+        onHover: {
+          enable: true,
+          mode: "grab",
         },
-        resize: true
+        resize: true,
       },
       modes: {
-        grab: { 
-          distance: 180, 
-          links: { 
-            opacity: 0.4 
-          } 
-        }
-      }
+        grab: {
+          distance: 180,
+          links: {
+            opacity: 0.4,
+          },
+        },
+      },
     },
-    detectRetina: true
+    detectRetina: true,
   };
 
   const fadeInUp = {
     hidden: { opacity: 0, y: 40 },
-    visible: { 
-      opacity: 1, 
+    visible: {
+      opacity: 1,
       y: 0,
-      transition: { duration: 0.8, ease: 'easeOut' }
-    }
+      transition: { duration: 0.8, ease: "easeOut" },
+    },
   };
 
   const staggerContainer = {
@@ -88,37 +88,39 @@ const Hero = () => {
       opacity: 1,
       transition: {
         staggerChildren: 0.2,
-        delayChildren: 0.3
-      }
-    }
+        delayChildren: 0.3,
+      },
+    },
   };
 
   const socialLinks = [
-  { 
-    icon: FiGithub, 
-    href: 'https://github.com/Mohsin-Imran-dev',  
-    label: 'GitHub',
-    color: 'hover:text-gray-900 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-gray-700'
-  },
-  { 
-    icon: FiLinkedin, 
-    href: 'https://www.linkedin.com/in/mohsinimran2211',  
-    label: 'LinkedIn',
-    color: 'hover:text-blue-600 hover:bg-blue-50 dark:hover:bg-blue-900/30'
-  },
-  { 
-    icon: FiMail, 
-    href: 'mailto:11mohsinimran11@gmail.com',  
-    label: 'Email',
-    color: 'hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/30'
-  },
-];
+    {
+      icon: FiGithub,
+      href: "https://github.com/Mohsin-Imran-dev",
+      label: "GitHub",
+      color:
+        "hover:text-gray-900 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-gray-700",
+    },
+    {
+      icon: FiLinkedin,
+      href: "https://www.linkedin.com/in/mohsinimran2211",
+      label: "LinkedIn",
+      color: "hover:text-blue-600 hover:bg-blue-50 dark:hover:bg-blue-900/30",
+    },
+    {
+      icon: FiMail,
+      href: "mailto:11mohsinimran11@gmail.com",
+      label: "Email",
+      color: "hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/30",
+    },
+  ];
   return (
-    <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background gradient */}
+    <section
+      id="hero"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+    >
       <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-purple-50 dark:from-dark-300 dark:via-dark-200 dark:to-dark-300" />
-      
-      {/* Animated shapes */}
+
       <div className="absolute inset-0 overflow-hidden">
         <motion.div
           animate={{
@@ -148,7 +150,6 @@ const Hero = () => {
         />
       </div>
 
-      {/* Particles */}
       <Particles
         id="tsparticles"
         init={particlesInit}
@@ -156,7 +157,6 @@ const Hero = () => {
         className="absolute inset-0"
       />
 
-      {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <motion.div
           variants={staggerContainer}
@@ -164,7 +164,6 @@ const Hero = () => {
           animate="visible"
           className="text-center"
         >
-          {/* Greeting Badge */}
           <motion.div variants={fadeInUp} className="mb-8">
             <motion.span
               whileHover={{ scale: 1.05 }}
@@ -178,7 +177,6 @@ const Hero = () => {
             </motion.span>
           </motion.div>
 
-          {/* Name */}
           <motion.h1
             variants={fadeInUp}
             className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black mb-6 tracking-tight"
@@ -190,20 +188,19 @@ const Hero = () => {
             </span>
           </motion.h1>
 
-          {/* Rotating titles */}
           <motion.div
             variants={fadeInUp}
             className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-700 dark:text-gray-300 mb-6 h-20 sm:h-16"
           >
             <TypeAnimation
               sequence={[
-                'Full Stack Developer',
+                "Full Stack Developer",
                 2000,
-                'React.js Developer',
+                "React.js Developer",
                 2000,
-                'MERN Stack Developer',
+                "MERN Stack Developer",
                 2000,
-                'Problem Solver',
+                "Problem Solver",
                 2000,
               ]}
               wrapper="span"
@@ -213,31 +210,39 @@ const Hero = () => {
             />
           </motion.div>
 
-          {/* Description */}
           <motion.p
             variants={fadeInUp}
             className="max-w-3xl mx-auto text-lg sm:text-xl text-gray-600 dark:text-gray-400 mb-10 leading-relaxed px-4"
           >
-            Passionate BSCS student at National Skills University crafting 
-            <span className="text-primary-600 dark:text-primary-400 font-semibold"> scalable web applications </span> 
+            Passionate BSCS student at National Skills University crafting
+            <span className="text-primary-600 dark:text-primary-400 font-semibold">
+              {" "}
+              scalable web applications{" "}
+            </span>
             and solving real-world problems.
-            <span className="block mt-2 text-primary-600 dark:text-primary-400 font-semibold">CGPA 3.98</span>
+            <span className="block mt-2 text-primary-600 dark:text-primary-400 font-semibold">
+              CGPA 3.98
+            </span>
           </motion.p>
 
-          {/* CTA Buttons */}
           <motion.div
             variants={fadeInUp}
             className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"
           >
             <Link to="projects" smooth={true} duration={500} offset={-70}>
               <motion.button
-                whileHover={{ scale: 1.05, boxShadow: "0 20px 40px rgba(59, 130, 246, 0.4)" }}
+                whileHover={{
+                  scale: 1.05,
+                  boxShadow: "0 20px 40px rgba(59, 130, 246, 0.4)",
+                }}
                 whileTap={{ scale: 0.95 }}
                 className="group px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-2xl font-semibold text-lg shadow-xl hover:shadow-2xl transition-all duration-300 w-full sm:w-auto"
               >
                 <span className="flex items-center gap-2">
                   View Projects
-                  <span className="group-hover:translate-x-1 transition-transform">→</span>
+                  <span className="group-hover:translate-x-1 transition-transform">
+                    →
+                  </span>
                 </span>
               </motion.button>
             </Link>
@@ -263,7 +268,6 @@ const Hero = () => {
             </Link>
           </motion.div>
 
-          {/* Social Links */}
           <motion.div
             variants={fadeInUp}
             className="flex justify-center gap-4 mb-12"
@@ -284,7 +288,6 @@ const Hero = () => {
             ))}
           </motion.div>
 
-          {/* Scroll indicator */}
           <motion.div
             animate={{ y: [0, 10, 0] }}
             transition={{ duration: 2, repeat: Infinity }}
@@ -294,13 +297,15 @@ const Hero = () => {
               whileHover={{ scale: 1.2 }}
               className="p-2 rounded-full -ml-[4.2vw] sm:-ml-[1.4vw] bg-gray-100 dark:bg-dark-100"
             >
-              <FiArrowDown className="text-primary-500 dark:text-primary-400" size={20} />
+              <FiArrowDown
+                className="text-primary-500 dark:text-primary-400"
+                size={20}
+              />
             </motion.div>
           </motion.div>
         </motion.div>
       </div>
 
-      {/* Bottom gradient fade */}
       <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white dark:from-dark-300 to-transparent" />
     </section>
   );

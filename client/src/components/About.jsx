@@ -1,4 +1,3 @@
-import React from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import {
@@ -65,13 +64,11 @@ const About = () => {
       id="about"
       className="relative py-20 lg:py-32 bg-white dark:bg-dark-300"
     >
-      {/* Background decoration */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-gradient-to-b from-blue-50/50 to-transparent dark:from-blue-900/10 rounded-full blur-3xl" />
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
         <motion.div
           ref={ref}
           initial={{ opacity: 0, y: 30 }}
@@ -95,7 +92,6 @@ const About = () => {
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-          {/* Left - Image/Illustration */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
@@ -103,7 +99,6 @@ const About = () => {
             className="relative"
           >
             <div className="relative mx-auto w-80 h-80 lg:w-96 lg:h-96">
-              {/* Decorative shapes */}
               <motion.div
                 animate={{ rotate: 360 }}
                 transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
@@ -112,40 +107,38 @@ const About = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-blue-400 to-purple-500 rounded-[2rem] rotate-6 opacity-10" />
               <div className="absolute inset-0 bg-gradient-to-tr from-blue-500 to-pink-500 rounded-[2rem] -rotate-3 opacity-20" />
 
-              {/* Main card */}
               <div className="absolute inset-3 glass-card rounded-[1.7rem] overflow-hidden flex items-center justify-center p-6 sm:p-8">
-  <div className="text-center">
-    <motion.div
-      animate={{
-        scale: [1, 1.03, 1],
-      }}
-      transition={{ duration: 3, repeat: Infinity }}
-      className="mb-4 sm:mb-6 relative mt-2 sm:mt-0"
-    >
-      <div className="w-32 h-32 sm:w-40 sm:h-40 lg:w-48 lg:h-48 mx-auto rounded-full overflow-hidden border-4 border-blue-500 shadow-2xl ring-4 ring-blue-100 dark:ring-blue-900">
-        <img
-          src="/PIC1.png"
-          alt="Mohsin Imran"
-          className="w-full h-full object-cover"
-        />
-      </div>
-    </motion.div>
-    <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white mb-1 sm:mb-2">
-      Mohsin Imran
-    </h3>
-    <div className="flex items-center justify-center gap-2 text-blue-600 dark:text-blue-400 font-semibold text-sm sm:text-base">
-      <FiCode />
-      <span>Full Stack Developer</span>
-    </div>
-    <div className="mt-3 sm:mt-4 mb-2 sm:mb-0 inline-block px-3 sm:px-4 py-1 sm:py-1.5 rounded-full bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-300 text-xs sm:text-sm font-semibold">
-      CGPA: 3.98
-    </div>
-  </div>
-</div>
+                <div className="text-center">
+                  <motion.div
+                    animate={{
+                      scale: [1, 1.03, 1],
+                    }}
+                    transition={{ duration: 3, repeat: Infinity }}
+                    className="mb-4 sm:mb-6 relative mt-2 sm:mt-0"
+                  >
+                    <div className="w-32 h-32 sm:w-40 sm:h-40 lg:w-48 lg:h-48 mx-auto rounded-full overflow-hidden border-4 border-blue-500 shadow-2xl ring-4 ring-blue-100 dark:ring-blue-900">
+                      <img
+                        src="/PIC1.png"
+                        alt="Mohsin Imran"
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+                  </motion.div>
+                  <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white mb-1 sm:mb-2">
+                    Mohsin Imran
+                  </h3>
+                  <div className="flex items-center justify-center gap-2 text-blue-600 dark:text-blue-400 font-semibold text-sm sm:text-base">
+                    <FiCode />
+                    <span>Full Stack Developer</span>
+                  </div>
+                  <div className="mt-3 sm:mt-4 mb-2 sm:mb-0 inline-block px-3 sm:px-4 py-1 sm:py-1.5 rounded-full bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-300 text-xs sm:text-sm font-semibold">
+                    CGPA: 3.98
+                  </div>
+                </div>
+              </div>
             </div>
           </motion.div>
 
-          {/* Right - Content */}
           <motion.div
             initial={{ opacity: 0, x: 50 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
@@ -155,7 +148,7 @@ const About = () => {
             <h3 className="text-3xl lg:text-4xl font-bold text-gray-900 dark:text-white leading-tight">
               A Passionate{" "}
               <span className="gradient-text">Full Stack Developer</span> from
-              Islamabad, Pakistan 📍
+              Islamabad, Pakistan
             </h3>
 
             <p className="text-gray-600 dark:text-gray-400 text-lg leading-relaxed">
@@ -182,7 +175,6 @@ const About = () => {
               meaningful projects.
             </p>
 
-            {/* Highlights Grid */}
             <div className="grid sm:grid-cols-2 gap-4 pt-4">
               {highlights.map((item, index) => (
                 <motion.div
@@ -205,7 +197,6 @@ const About = () => {
           </motion.div>
         </div>
 
-        {/* Stats Cards */}
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}

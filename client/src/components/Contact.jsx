@@ -52,7 +52,6 @@ const Contact = () => {
       ...prev,
       [name]: value,
     }));
-    // Clear error when user starts typing
     if (errors[name]) {
       setErrors((prev) => ({
         ...prev,
@@ -97,7 +96,6 @@ const Contact = () => {
           autoClose: 5000,
         },
       );
-      console.error("Contact form error:", error);
     } finally {
       setLoading(false);
     }
@@ -148,14 +146,12 @@ const Contact = () => {
       id="contact"
       className="relative py-20 lg:py-32 bg-gray-50 dark:bg-dark-200"
     >
-      {/* Background decoration */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-0 left-0 w-96 h-96 bg-gradient-to-br from-blue-100/50 to-transparent dark:from-blue-900/10 rounded-full blur-3xl" />
         <div className="absolute bottom-0 right-0 w-96 h-96 bg-gradient-to-tl from-purple-100/50 to-transparent dark:from-purple-900/10 rounded-full blur-3xl" />
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
         <motion.div
           ref={ref}
           initial={{ opacity: 0, y: 30 }}
@@ -176,7 +172,6 @@ const Contact = () => {
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16">
-          {/* Left - Contact Info */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
@@ -194,7 +189,6 @@ const Contact = () => {
               </p>
             </div>
 
-            {/* Contact Cards */}
             <div className="space-y-4">
               {contactInfo.map((info, index) => (
                 <motion.a
@@ -220,7 +214,6 @@ const Contact = () => {
               ))}
             </div>
 
-            {/* Social Links */}
             <div>
               <h4 className="text-lg font-semibold text-gray-900 dark:text-white mb-4">
                 Follow me on
@@ -244,7 +237,6 @@ const Contact = () => {
             </div>
           </motion.div>
 
-          {/* Right - Contact Form */}
           <motion.div
             initial={{ opacity: 0, x: 50 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
@@ -252,7 +244,6 @@ const Contact = () => {
           >
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid sm:grid-cols-2 gap-6">
-                {/* Name Field */}
                 <div>
                   <label
                     htmlFor="name"
@@ -278,7 +269,6 @@ const Contact = () => {
                   )}
                 </div>
 
-                {/* Email Field */}
                 <div>
                   <label
                     htmlFor="email"
@@ -305,7 +295,6 @@ const Contact = () => {
                 </div>
               </div>
 
-              {/* Subject Field */}
               <div>
                 <label
                   htmlFor="subject"
@@ -331,7 +320,6 @@ const Contact = () => {
                 )}
               </div>
 
-              {/* Message Field */}
               <div>
                 <label
                   htmlFor="message"
@@ -357,7 +345,6 @@ const Contact = () => {
                 )}
               </div>
 
-              {/* Submit Button */}
               <motion.button
                 type="submit"
                 disabled={loading}

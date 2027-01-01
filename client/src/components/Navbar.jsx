@@ -14,10 +14,9 @@ const Navbar = () => {
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
-      
-      // ✅ Manual active section detection
+
       const sections = ["hero", "about", "skills", "projects", "contact"];
-      const scrollPosition = window.scrollY + 150; // Offset for navbar height
+      const scrollPosition = window.scrollY + 150;
 
       for (let i = sections.length - 1; i >= 0; i--) {
         const section = document.getElementById(sections[i]);
@@ -30,7 +29,7 @@ const Navbar = () => {
         }
       }
     };
-    
+
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -65,7 +64,6 @@ const Navbar = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
-          {/* Logo */}
           <motion.div
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
@@ -84,7 +82,6 @@ const Navbar = () => {
             </Link>
           </motion.div>
 
-          {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-1">
             {navLinks.map((link) => (
               <Link
@@ -106,7 +103,6 @@ const Navbar = () => {
             ))}
           </div>
 
-          {/* Right side buttons */}
           <div className="hidden md:flex items-center space-x-4">
             <motion.button
               whileHover={{ scale: 1.1 }}
@@ -130,7 +126,6 @@ const Navbar = () => {
             </motion.a>
           </div>
 
-          {/* Mobile menu button */}
           <div className="md:hidden flex items-center gap-3">
             <motion.button
               whileHover={{ scale: 1.1 }}
@@ -153,7 +148,6 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* Mobile menu */}
       <AnimatePresence>
         {isOpen && (
           <motion.div

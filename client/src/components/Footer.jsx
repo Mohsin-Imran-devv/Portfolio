@@ -46,10 +46,8 @@ const Footer = () => {
   return (
     <footer className="relative bg-white dark:bg-dark-300 border-t border-gray-200 dark:border-gray-700">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Main Footer Content */}
         <div className="py-12 lg:py-16">
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
-            {/* Brand Column */}
             <div className="sm:col-span-2 lg:col-span-1">
               <motion.div
                 whileHover={{ scale: 1.05 }}
@@ -91,7 +89,6 @@ const Footer = () => {
               </div>
             </div>
 
-            {/* Quick Links */}
             <div>
               <h3 className="text-lg ml-3 font-bold text-gray-900 dark:text-white mb-4">
                 Quick Links
@@ -114,7 +111,6 @@ const Footer = () => {
               </ul>
             </div>
 
-            {/* Services */}
             <div>
               <h3 className="text-lg ml-3 font-bold text-gray-900 dark:text-white mb-4">
                 Services
@@ -137,7 +133,6 @@ const Footer = () => {
               </ul>
             </div>
 
-            {/* Contact Info */}
             <div>
               <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-4">
                 Contact Info
@@ -169,7 +164,6 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Bottom Bar */}
         <div className="py-6 border-t border-gray-200 dark:border-gray-700">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="text-gray-600 dark:text-gray-400 text-sm flex items-center gap-1">
