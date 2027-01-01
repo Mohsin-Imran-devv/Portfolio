@@ -21,7 +21,7 @@ const About = () => {
   const stats = [
     {
       icon: FiCode,
-      value: "10+",
+      value: "15+",
       label: "Projects Completed",
       gradient: "from-blue-500 to-blue-600",
       shadow: "shadow-blue-500/25",
@@ -124,7 +124,7 @@ const About = () => {
     >
       <div className="w-32 h-32 sm:w-40 sm:h-40 lg:w-48 lg:h-48 mx-auto rounded-full overflow-hidden border-4 border-blue-500 shadow-2xl ring-4 ring-blue-100 dark:ring-blue-900">
         <img
-          src="/PIC1.jpeg"
+          src="/PIC1.png"
           alt="Mohsin Imran"
           className="w-full h-full object-cover"
         />

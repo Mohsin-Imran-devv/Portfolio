@@ -32,7 +32,7 @@ const Resume = () => {
       icon: FiBriefcase,
       title: 'Experience',
       items: [
-        '10+ Full Stack Projects',
+        '15+ Full Stack Projects',
         'Open Source Contributor',
         'Freelance Developer',
       ]
@@ -175,7 +175,7 @@ const Resume = () => {
                   </div>
                   <div className="space-y-1">
                     <div className="text-xs text-gray-500 dark:text-gray-400 uppercase tracking-wider">Projects</div>
-                    <div className="font-semibold text-gray-900 dark:text-white">10+</div>
+                    <div className="font-semibold text-gray-900 dark:text-white">15+</div>
                     <div className="text-sm text-blue-600 dark:text-blue-400 font-medium">Completed</div>
                   </div>
                   <div className="space-y-1">

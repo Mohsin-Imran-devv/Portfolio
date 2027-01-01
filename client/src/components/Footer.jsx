@@ -1,42 +1,46 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { Link } from 'react-scroll';
-import { 
-  FiGithub, FiLinkedin, FiMail, FiArrowUp, 
-  FiHeart, FiCode 
-} from 'react-icons/fi';
+import React from "react";
+import { motion } from "framer-motion";
+import { Link } from "react-scroll";
+import {
+  FiGithub,
+  FiLinkedin,
+  FiMail,
+  FiArrowUp,
+  FiHeart,
+  FiCode,
+} from "react-icons/fi";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const quickLinks = [
-    { name: 'Home', to: 'hero' },
-    { name: 'About', to: 'about' },
-    { name: 'Skills', to: 'skills' },
-    { name: 'Projects', to: 'projects' },
-    { name: 'Contact', to: 'contact' },
+    { name: "Home", to: "hero" },
+    { name: "About", to: "about" },
+    { name: "Skills", to: "skills" },
+    { name: "Projects", to: "projects" },
+    { name: "Contact", to: "contact" },
   ];
 
- const socialLinks = [
-  { 
-    icon: FiGithub, 
-    href: 'https://github.com/Mohsin-Imran-devv',  
-    label: 'GitHub' 
-  },
-  { 
-    icon: FiLinkedin, 
-    href: 'https://www.linkedin.com/in/mohsinimran2211',  
-    label: 'LinkedIn' 
-  },
-  { 
-    icon: FiMail, 
-    href: 'mailto:11mohsinimran11@gmail.com',  
-    label: 'Email' 
-  },
-];
+  const socialLinks = [
+    {
+      icon: FiGithub,
+      href: "https://github.com/Mohsin-Imran-devv",
+      label: "GitHub",
+    },
+    {
+      icon: FiLinkedin,
+      href: "https://www.linkedin.com/in/mohsinimran2211",
+      label: "LinkedIn",
+    },
+    {
+      icon: FiMail,
+      href: "mailto:11mohsinimran11@gmail.com",
+      label: "Email",
+    },
+  ];
 
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
@@ -51,14 +55,23 @@ const Footer = () => {
                 whileHover={{ scale: 1.05 }}
                 className="inline-block mb-4"
               >
-                <Link to="hero" smooth={true} duration={500} className="cursor-pointer">
-                  <span className="text-2xl font-bold gradient-text">Mohsin</span>
-                  <span className="text-2xl font-bold text-gray-800 dark:text-white">.dev</span>
+                <Link
+                  to="hero"
+                  smooth={true}
+                  duration={500}
+                  className="cursor-pointer"
+                >
+                  <span className="text-2xl font-bold gradient-text">
+                    Mohsin
+                  </span>
+                  <span className="text-2xl font-bold text-gray-800 dark:text-white">
+                    .dev
+                  </span>
                 </Link>
               </motion.div>
               <p className="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
-                Full Stack Developer passionate about building scalable web applications 
-                and solving real-world problems.
+                Full Stack Developer passionate about building scalable web
+                applications and solving real-world problems.
               </p>
               <div className="flex gap-3">
                 {socialLinks.map((social, index) => (
@@ -80,7 +93,7 @@ const Footer = () => {
 
             {/* Quick Links */}
             <div>
-              <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-4">
+              <h3 className="text-lg ml-3 font-bold text-gray-900 dark:text-white mb-4">
                 Quick Links
               </h3>
               <ul className="space-y-3">
@@ -103,16 +116,16 @@ const Footer = () => {
 
             {/* Services */}
             <div>
-              <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-4">
+              <h3 className="text-lg ml-3 font-bold text-gray-900 dark:text-white mb-4">
                 Services
               </h3>
               <ul className="space-y-3">
                 {[
-                  'Web Development',
-                  'Frontend Development',
-                  'Backend Development',
-                  'API Integration',
-                  'UI/UX Design',
+                  "Web Development",
+                  "Frontend Development",
+                  "Backend Development",
+                  "API Integration",
+                  "UI/UX Design",
                 ].map((service, index) => (
                   <li key={index}>
                     <span className="text-gray-600 dark:text-gray-400 flex items-center gap-2 group">
@@ -131,11 +144,17 @@ const Footer = () => {
               </h3>
               <ul className="space-y-3">
                 <li className="text-gray-600 dark:text-gray-400 flex items-start gap-2">
-                  <FiMail className="mt-1 flex-shrink-0 text-blue-600 dark:text-blue-400" size={16} />
+                  <FiMail
+                    className="mt-1 flex-shrink-0 text-blue-600 dark:text-blue-400"
+                    size={16}
+                  />
                   <span>11mohsinimran11@gmail.com</span>
                 </li>
                 <li className="text-gray-600 dark:text-gray-400 flex items-start gap-2">
-                  <FiCode className="mt-1 flex-shrink-0 text-purple-600 dark:text-purple-400" size={16} />
+                  <FiCode
+                    className="mt-1 flex-shrink-0 text-purple-600 dark:text-purple-400"
+                    size={16}
+                  />
                   <span>Islamabad, Pakistan</span>
                 </li>
                 <li className="text-gray-600 dark:text-gray-400 flex items-center gap-2">
@@ -154,11 +173,14 @@ const Footer = () => {
         <div className="py-6 border-t border-gray-200 dark:border-gray-700">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="text-gray-600 dark:text-gray-400 text-sm flex items-center gap-1">
-              © {currentYear} Mohsin Imran. Built with 
-              <FiHeart className="text-red-500 inline animate-pulse" size={16} />
+              © {currentYear} Mohsin Imran. Built with
+              <FiHeart
+                className="text-red-500 inline animate-pulse"
+                size={16}
+              />
               and React.js
             </p>
-            
+
             <motion.button
               onClick={scrollToTop}
               whileHover={{ scale: 1.1 }}

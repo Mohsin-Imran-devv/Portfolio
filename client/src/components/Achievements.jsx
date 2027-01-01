@@ -24,7 +24,7 @@ const Achievements = () => {
     },
     {
       icon: FiCode,
-      title: '10+ Projects',
+      title: '15+ Projects',
       description: 'Completed full-stack projects with real-world applications',
       gradient: 'from-blue-400 to-blue-600',
       shadow: 'shadow-blue-500/25',
@@ -193,7 +193,7 @@ const Achievements = () => {
             <div className="relative grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
               {[
                 { value: '3.98', label: 'CGPA' },
-                { value: '10+', label: 'Projects' },
+                { value: '15+', label: 'Projects' },
                 { value: '6+', label: 'Technologies' },
                 { value: '100%', label: 'Dedication' },
               ].map((stat, index) => (
